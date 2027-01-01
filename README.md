@@ -35,6 +35,7 @@ Once installed, your AI agent can answer startup questions by referencing real l
 **Sam Altman, Paul Graham, Peter Thiel, Marc Andreessen, Reid Hoffman**, and many others.
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier).
 
 ## 📦 What's Inside
 
